@@ -1,0 +1,87 @@
+/* Page background */
+.dashboard {
+  min-height: 100vh;
+  background: #f4f6f8;
+  padding: 40px;
+  font-family: "Segoe UI", sans-serif;
+}
+
+/* Card */
+.dashboard-card {
+  background: #ffffff;
+  padding: 25px;
+  border-radius: 10px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+}
+
+/* Heading */
+.dashboard-card h2 {
+  margin-bottom: 20px;
+  color: #333;
+}
+
+/* Table */
+.payment-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.payment-table th {
+  background: #f1f3f5;
+  padding: 12px;
+  text-align: left;
+  font-weight: 600;
+}
+
+.payment-table td {
+  padding: 12px;
+  border-bottom: 1px solid #eaeaea;
+}
+
+.payment-table tr:hover {
+  background: #f9fafb;
+}
+
+/* Status badges */
+.status {
+  padding: 5px 12px;
+  border-radius: 20px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.status.paid {
+  background: #e6f4ea;
+  color: #137333;
+}
+
+.status.refunded {
+  background: #fdecea;
+  color: #d93025;
+}
+
+.status.failed {
+  background: #fff4e5;
+  color: #e37400;
+}
+
+/* Buttons */
+.refund-btn {
+  padding: 6px 14px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  background: #1976d2;
+  color: #fff;
+  font-weight: 500;
+}
+
+.refund-btn:hover {
+  background: #125aa0;
+}
+
+/* Disabled action */
+.disabled {
+  color: #aaa;
+  font-size: 18px;
+}
